@@ -68,12 +68,12 @@
     <div *ngIf="featuredProject as featured" class="mb-8">
       <article class="surface-card rounded-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
         <div
-          class="lg:col-span-7 relative group cursor-pointer bg-zinc-950 overflow-hidden aspect-[16/10] lg:aspect-auto border-b lg:border-b-0 lg:border-r border-zinc-800"
+          class="lg:col-span-7 relative group cursor-pointer bg-zinc-950 overflow-hidden flex items-center justify-center p-2 sm:p-3 border-b lg:border-b-0 lg:border-r border-zinc-800"
           (click)="openGallery(featured)">
           <img
             [src]="featured.coverImage"
             [alt]="featured.title"
-            class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-300">
+            class="w-full max-h-80 object-contain rounded group-hover:scale-[1.01] transition-transform duration-300">
         </div>
 
         <div class="lg:col-span-5 p-6 sm:p-7 flex flex-col justify-between gap-6">
@@ -126,12 +126,12 @@
         class="surface-card rounded-xl overflow-hidden flex flex-col justify-between group">
         <div>
           <div
-            class="aspect-[16/9] bg-zinc-950 overflow-hidden cursor-pointer border-b border-zinc-800"
+            class="aspect-[16/9] bg-zinc-950 overflow-hidden cursor-pointer border-b border-zinc-800 flex items-center justify-center p-2"
             (click)="openGallery(project)">
             <img
               [src]="project.coverImage"
               [alt]="project.title"
-              class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-300">
+              class="w-full h-full object-contain rounded group-hover:scale-[1.01] transition-transform duration-300">
           </div>
 
           <div class="p-6 space-y-2.5">

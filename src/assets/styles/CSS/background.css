@@ -1,6 +1,11 @@
 .myBackground {
-  background-image: url("../../background/PortfolioBackground2.png");
-  background-repeat: no-repeat;
-  background-size: cover;
-  color: white;
-}/*# sourceMappingURL=background.css.map */
+  background-color: #050814;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(56, 189, 248, 0.14), transparent),
+    radial-gradient(ellipse 60% 40% at 85% 30%, rgba(99, 102, 241, 0.10), transparent),
+    url("../../background/PortfolioBackground2.png");
+  background-repeat: no-repeat, no-repeat, repeat;
+  background-size: 100% 100%, 100% 100%, 900px auto;
+  background-attachment: fixed;
+  color: #f1f5f9;
+}

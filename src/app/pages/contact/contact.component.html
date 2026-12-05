@@ -1,1 +1,88 @@
-<p>contact works!</p>
+<div class="max-w-3xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
+  <div class="space-y-3 mb-10">
+    <h1 class="text-3xl sm:text-4xl font-display font-bold text-white">Contact</h1>
+    <p class="text-sm sm:text-base text-zinc-400">
+      Feel free to reach out by email, LinkedIn, or phone.
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+    <div class="surface-card rounded-xl p-5 sm:col-span-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div class="flex items-center gap-3.5">
+        <div class="w-10 h-10 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-300 shrink-0">
+          <i class="fa-regular fa-envelope"></i>
+        </div>
+        <div>
+          <p class="text-xs font-mono text-zinc-500">Email</p>
+          <p class="font-medium text-base text-white break-all">{{ email }}</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button
+          type="button"
+          (click)="copyEmail()"
+          class="btn-outline !py-2 !px-3.5 !text-xs">
+          <i class="fa-regular" [ngClass]="copied ? 'fa-circle-check text-emerald-400' : 'fa-copy'"></i>
+          <span>{{ copied ? 'Copied' : 'Copy' }}</span>
+        </button>
+        <a
+          href="mailto:raularcefernandez@gmail.com?subject=Job Offer"
+          class="btn-solid !py-2 !px-3.5 !text-xs">
+          <span>Send email</span>
+        </a>
+      </div>
+    </div>
+
+    <a
+      href="https://www.linkedin.com/in/raularce-dev/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="surface-card rounded-xl p-5 flex items-center gap-3.5 group">
+      <div class="w-10 h-10 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-300 shrink-0">
+        <i class="fa-brands fa-linkedin-in"></i>
+      </div>
+      <div class="min-w-0">
+        <p class="text-xs font-mono text-zinc-500">LinkedIn</p>
+        <p class="font-medium text-sm text-zinc-100 group-hover:text-white truncate">&#64;raularce-dev</p>
+      </div>
+      <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-600 ml-auto group-hover:text-zinc-300"></i>
+    </a>
+
+    <a
+      href="https://github.com/raularce-dev"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="surface-card rounded-xl p-5 flex items-center gap-3.5 group">
+      <div class="w-10 h-10 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-300 shrink-0">
+        <i class="fa-brands fa-github"></i>
+      </div>
+      <div class="min-w-0">
+        <p class="text-xs font-mono text-zinc-500">GitHub</p>
+        <p class="font-medium text-sm text-zinc-100 group-hover:text-white truncate">github.com/raularce-dev</p>
+      </div>
+      <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-600 ml-auto group-hover:text-zinc-300"></i>
+    </a>
+
+    <a
+      href="tel:+34605363470"
+      class="surface-card rounded-xl p-5 flex items-center gap-3.5 group">
+      <div class="w-10 h-10 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-300 shrink-0">
+        <i class="fa-solid fa-phone text-sm"></i>
+      </div>
+      <div>
+        <p class="text-xs font-mono text-zinc-500">Phone</p>
+        <p class="font-medium text-sm text-zinc-100 group-hover:text-white">+34 605 36 34 70</p>
+      </div>
+    </a>
+
+    <div class="surface-card rounded-xl p-5 flex items-center gap-3.5">
+      <div class="w-10 h-10 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-300 shrink-0">
+        <i class="fa-solid fa-location-dot text-sm"></i>
+      </div>
+      <div>
+        <p class="text-xs font-mono text-zinc-500">Location</p>
+        <p class="font-medium text-sm text-zinc-100">Málaga, Spain</p>
+      </div>
+    </div>
+  </div>
+</div>

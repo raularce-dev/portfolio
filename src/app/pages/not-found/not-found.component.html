@@ -1,13 +1,20 @@
-<div id="body" class="flex justify-center items-center lg:py-8 py-2 flex-col gap-12 min-h-screen">
-
-    <div id="code" class="lg:text-9xl text-6xl font-bold">404<i class="fa-solid fa-face-sad-tear lg:text-9xl text-6xl lg:ml-8 ml-3"></i></div>
-
-    <div id="message">
-        <p class="lg:text-6xl text-4xl mx-20 text-center font-bold">It seems that the page you are looking for doesn't exist.</p>
+<div class="min-h-[70vh] flex items-center justify-center px-4 py-16">
+  <div class="surface-card rounded-xl p-8 sm:p-10 max-w-md w-full text-center space-y-5">
+    <p class="text-5xl sm:text-6xl font-display font-bold text-white">404</p>
+    <div class="space-y-2">
+      <h1 class="text-lg font-display font-semibold text-zinc-100">Page not found</h1>
+      <p class="text-sm text-zinc-400">
+        The page you are looking for doesn't exist.
+      </p>
     </div>
 
-    <div id="backButton">
-        <button (click)="goBack()" class="bg-white text-blue-950 font-bold text-2xl px-4 py-2 rounded">Go back</button>
+    <div class="flex flex-wrap items-center justify-center gap-2.5 pt-2">
+      <button type="button" (click)="goBack()" class="btn-outline">
+        Go back
+      </button>
+      <a routerLink="/" class="btn-solid">
+        Home
+      </a>
     </div>
-
+  </div>
 </div>

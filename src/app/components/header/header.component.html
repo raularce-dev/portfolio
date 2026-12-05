@@ -1,13 +1,95 @@
-<nav class="bg-black min-h-min flex justify-between w-full">
-    <a id="logo" class="lg:ml-4 flex justify-center items-center" routerLink="/">
-        <img src="https://raulfarce01.github.io/portfolio/assets/logo/Logo_md.png" alt="Logo" class="w-9/12">
+<header class="sticky top-0 z-40 w-full border-b border-zinc-800/80 bg-zinc-950/90 backdrop-blur-md">
+  <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+    <a routerLink="/" (click)="closeMenu()" class="flex items-center gap-3 group">
+      <img
+        src="assets/logo/Logo_md.png"
+        alt="Raúl Arce Fernández Logo"
+        class="w-9 h-9 rounded-md border border-zinc-800 bg-black p-1 object-contain">
+      <span class="font-display font-semibold text-base text-zinc-100 group-hover:text-white transition-colors">
+        Raúl Arce
+      </span>
     </a>
-    <div id="buttons" class="flex lg:h-18">
-        <a class="hover:border-b-2 hover:border-white border-b-2 border-black text-sm lg:text-lg text-center mr-6" routerLink="/about">
-            <p id="about" class="flex justify-center items-center lg:mx-3 h-full lg:py-4 lg:h-24">About</p>
-        </a>
-        <a class="hover:border-b-2 hover:border-white border-b-2 border-black lg:mr-6 text-sm lg:text-lg text-center mr-10" href="mailto:raulfarce01@gmail.com?subject=Job Offer">
-            <p id="contact" class="flex justify-center items-center lg:mx-3 h-full lg:py-4 lg:h-24">Contact</p>
-        </a>
+
+    <!-- Desktop Navigation -->
+    <div class="hidden md:flex items-center gap-1">
+      <a
+        routerLink="/"
+        routerLinkActive="text-white bg-zinc-900"
+        [routerLinkActiveOptions]="{ exact: true }"
+        class="px-3.5 py-1.5 rounded-md text-sm text-zinc-400 hover:text-zinc-100 transition-colors">
+        Home
+      </a>
+      <a
+        routerLink="/"
+        fragment="projects"
+        class="px-3.5 py-1.5 rounded-md text-sm text-zinc-400 hover:text-zinc-100 transition-colors">
+        Projects
+      </a>
+      <a
+        routerLink="/about"
+        routerLinkActive="text-white bg-zinc-900"
+        class="px-3.5 py-1.5 rounded-md text-sm text-zinc-400 hover:text-zinc-100 transition-colors">
+        About
+      </a>
+      <a
+        routerLink="/contact"
+        routerLinkActive="text-white bg-zinc-900"
+        class="px-3.5 py-1.5 rounded-md text-sm text-zinc-400 hover:text-zinc-100 transition-colors">
+        Contact
+      </a>
+      <a
+        href="mailto:raularcefernandez@gmail.com?subject=Job Offer"
+        class="ml-3 btn-solid !py-1.5 !px-3.5 !text-sm">
+        Email me
+      </a>
     </div>
-</nav>
+
+    <!-- Mobile Menu Button -->
+    <button
+      type="button"
+      (click)="toggleMenu()"
+      aria-label="Toggle navigation menu"
+      class="md:hidden w-9 h-9 rounded-md bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-300 hover:text-white">
+      <i class="fa-solid" [ngClass]="mobileMenuOpen ? 'fa-xmark' : 'fa-bars'"></i>
+    </button>
+  </nav>
+
+  <!-- Mobile Dropdown -->
+  <div *ngIf="mobileMenuOpen" class="md:hidden border-t border-zinc-800 bg-zinc-950 px-4 py-3 space-y-1">
+    <a
+      routerLink="/"
+      (click)="closeMenu()"
+      routerLinkActive="text-white bg-zinc-900"
+      [routerLinkActiveOptions]="{ exact: true }"
+      class="block px-3 py-2 rounded-md text-sm text-zinc-300 hover:bg-zinc-900">
+      Home
+    </a>
+    <a
+      routerLink="/"
+      fragment="projects"
+      (click)="closeMenu()"
+      class="block px-3 py-2 rounded-md text-sm text-zinc-300 hover:bg-zinc-900">
+      Projects
+    </a>
+    <a
+      routerLink="/about"
+      (click)="closeMenu()"
+      routerLinkActive="text-white bg-zinc-900"
+      class="block px-3 py-2 rounded-md text-sm text-zinc-300 hover:bg-zinc-900">
+      About
+    </a>
+    <a
+      routerLink="/contact"
+      (click)="closeMenu()"
+      routerLinkActive="text-white bg-zinc-900"
+      class="block px-3 py-2 rounded-md text-sm text-zinc-300 hover:bg-zinc-900">
+      Contact
+    </a>
+    <a
+      href="mailto:raularcefernandez@gmail.com?subject=Job Offer"
+      (click)="closeMenu()"
+      class="btn-solid w-full mt-2 !text-sm">
+      raularcefernandez&#64;gmail.com
+    </a>
+  </div>
+</header>

@@ -1,16 +1,32 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark scroll-smooth">
 <head>
   <meta charset="utf-8">
-  <title>Portfolio</title>
-  <base href="/portfolio/">
+  <title>Raúl Arce Fernández — Fullstack Developer</title>
+  <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Raúl Arce Fernández, Fullstack Web Developer working with PHP, Symfony, Laravel, Angular and MySQL.">
   <link rel="icon" type="image/x-icon" href="./assets/logo/Logo_sm.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="./assets/styles/CSS/background.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Space Grotesk', 'Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
   <script src="https://kit.fontawesome.com/339ad83339.js" crossorigin="anonymous"></script>
 </head>
-<body class="myBackground">
-  <app-root class="min-h-screen"></app-root>
+<body class="myBackground antialiased selection:bg-zinc-700 selection:text-white">
+  <app-root class="min-h-screen flex flex-col"></app-root>
 </body>
 </html>

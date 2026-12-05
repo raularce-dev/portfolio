@@ -1,114 +1,156 @@
-<div class="flex flex-col justify-around items-center gap-6 p-4 lg:p-8">
-    <h1 class="text-2xl lg:text-4xl font-bold">About me ;D</h1>
+<div class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-14">
+  <!-- PROFILE -->
+  <section class="surface-card rounded-xl p-6 sm:p-9">
+    <div class="flex flex-col md:flex-row items-center md:items-start gap-8">
+      <div class="w-40 h-40 sm:w-48 sm:h-48 shrink-0 rounded-full overflow-hidden border border-zinc-700 bg-zinc-950">
+        <img
+          src="assets/me/me4.jpg"
+          alt="Raúl Arce Fernández"
+          class="w-full h-full object-cover object-center">
+      </div>
 
-    <section class="about flex flex-col justify-around items-center">
-
-        <div class="text-lg text-center">
-            <p>
-                If you want to check my Curriculum Vitae, click <a target="_blank" href="https://raularce-dev.github.io/portfolio/assets/CV/CV_Fullstack_RaulArceFernandez.pdf" download="CV_Fullstack_RaulArceFernandez" class="underline text-teal-500 hover:text-white">here (English)</a>
-            </p>
-
+      <div class="flex-1 text-center md:text-left space-y-4">
+        <div>
+          <h1 class="text-3xl sm:text-4xl font-display font-bold text-white">About me</h1>
+          <p class="text-sm font-mono text-zinc-400 mt-1">Raúl Arce Fernández · Born 13 July 2001 in Ceuta, Spain</p>
         </div>
 
-        <div class="content flex flex-col lg:flex-row gap-4 lg:gap-6">
-            <div class="justify-center items-center flex p-4 lg:p-12 rounded-full overflow-hidden mx-auto lg:mx-0" style="width: 250px; height: 250px; flex-shrink: 0;">
-                <img src="https://raularce-dev.github.io/portfolio/assets/me/me4.jpg" alt="My gorgeous face :v" style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
-            </div>
+        <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+          I'm a Fullstack Web Developer currently living in Málaga. I enjoy learning new tools and technologies whenever I get the chance, and I use AI-assisted tools efficiently to speed up debugging and refactoring—without overusing them, so every product keeps its own engineering quality and identity. When I was 7 years old I actually wanted to be a perfumer and a chemist (I even studied French in secondary school for it), until high school C and C++ classes got me hooked on programming.
+        </p>
 
-            <div class="text-sm lg:text-xl flex flex-col justify-center px-2 lg:px-0">
-                <p>Hi, I'm Raúl Arce Fernández. I was born the 13th july 2001 in Ceuta, Spain. I'm a web application
-                    developer, but it wasn't my first idea as a child.</p>
+        <div class="flex flex-wrap items-center justify-center md:justify-start gap-2.5 pt-1">
+          <a
+            href="assets/CV/CV_Fullstack_RaulArceFernandez.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-solid">
+            <i class="fa-regular fa-file-pdf"></i>
+            <span>View CV (English)</span>
+          </a>
+          <a
+            href="assets/CV/CV_Fullstack_RaulArceFernandez.pdf"
+            download="CV_Fullstack_RaulArceFernandez.pdf"
+            class="btn-outline">
+            <i class="fa-solid fa-download text-xs"></i>
+            <span>Download PDF</span>
+          </a>
+          <a
+            href="mailto:raularcefernandez@gmail.com?subject=Job Offer"
+            class="btn-outline">
+            <i class="fa-regular fa-envelope"></i>
+            <span>Email me</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-                <p>I like to learn about new things, the more, the better, and when I was 7 years old, I wanted to
-                    be a perfumer and a chemist. That was my idea for 8 years, also I studied french in my
-                    Secondary school because after finishing the career
-                    I was going to study a perfumist master degree.</p>
+  <!-- EXPERIENCE -->
+  <section class="space-y-6">
+    <h2 class="text-2xl sm:text-3xl font-display font-bold text-white">Experience</h2>
+
+    <div class="space-y-4">
+      <article class="surface-card rounded-xl p-6 flex flex-col md:flex-row gap-6 items-start md:items-center">
+        <div class="w-full md:w-44 shrink-0 bg-white rounded-lg p-3 flex items-center justify-center h-24">
+          <img src="assets/me/logo_ingeso.jpg" alt="Ingeso logo" class="max-h-16 w-auto object-contain">
+        </div>
+        <div class="flex-1 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-lg sm:text-xl font-display font-bold text-white">Ingeso — Laboral Group</h3>
+              <p class="text-sm text-zinc-400">PHP Developer</p>
             </div>
+            <span class="text-xs font-mono text-zinc-400 bg-zinc-900 border border-zinc-800 px-2.5 py-1 rounded">
+              Dec 2025 – Present
+            </span>
+          </div>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            Working on <strong class="text-white font-medium">Laboral Group</strong>, a human resources web application built with PHP, MySQL, and Bootstrap to help companies manage their HR needs.
+          </p>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Collaborating with the team on a large codebase and refactoring older modules so the project is cleaner and easier to maintain.
+          </p>
+        </div>
+      </article>
+
+      <article class="surface-card rounded-xl p-6 flex flex-col md:flex-row gap-6 items-start md:items-center">
+        <div class="w-full md:w-44 shrink-0 bg-white rounded-lg p-3 flex items-center justify-center h-24">
+          <img src="assets/me/logo_premiumpay.png" alt="PremiumPay logo" class="max-h-12 w-auto object-contain">
+        </div>
+        <div class="flex-1 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-lg sm:text-xl font-display font-bold text-white">Betandeal — PremiumPay</h3>
+              <p class="text-sm text-zinc-400">PHP Symfony Developer</p>
+            </div>
+            <span class="text-xs font-mono text-zinc-400 bg-zinc-900 border border-zinc-800 px-2.5 py-1 rounded">
+              Jan 2024 – Nov 2025
+            </span>
+          </div>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            After building <strong class="text-white font-medium">Awazon</strong> to learn Symfony, Doctrine, and Bootstrap, Betandeal reached out and I joined the team working on <strong class="text-white font-medium">PremiumPay</strong>, a tipster-based platform using Symfony, MySQL, Git, Docker, and CSS.
+          </p>
+        </div>
+      </article>
+
+      <article class="surface-card rounded-xl p-6 flex flex-col md:flex-row gap-6 items-start md:items-center">
+        <div class="w-full md:w-44 shrink-0 bg-white rounded-lg p-3 flex items-center justify-center h-24">
+          <img src="assets/me/tecnalis.png" alt="Tecnalis logo" class="max-h-12 w-auto object-contain">
+        </div>
+        <div class="flex-1 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-lg sm:text-xl font-display font-bold text-white">Tecnalis - GiG</h3>
+              <p class="text-sm text-zinc-400">Fullstack Developer (Delivery Department)</p>
+            </div>
+            <span class="text-xs font-mono text-zinc-400 bg-zinc-900 border border-zinc-800 px-2.5 py-1 rounded">
+              Mar 2022 – Jan 2024
+            </span>
+          </div>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            Started with my internship from March to June 2022 and stayed on with a full-time contract in the Delivery department, integrating and styling provider casino games with native CSS and fixing live client issues.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="space-y-6">
+    <h2 class="text-2xl sm:text-3xl font-display font-bold text-white">Education &amp; Certifications</h2>
+
+    <div class="surface-card rounded-xl p-6 sm:p-8 flex flex-col md:flex-row-reverse items-center gap-8">
+      <div class="w-44 h-44 sm:w-52 sm:h-52 shrink-0 rounded-xl overflow-hidden border border-zinc-800">
+        <img
+          src="assets/me/graduacion2.jpg"
+          alt="End of degree graduation"
+          class="w-full h-full object-cover object-center">
+      </div>
+
+      <div class="flex-1 space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div class="rounded-lg bg-zinc-950 border border-zinc-800 p-4">
+            <span class="text-xs font-mono text-zinc-500">Feb 2023 – Jun 2024</span>
+            <h3 class="font-display font-semibold text-white mt-1">Master's in Full-Stack Web Dev</h3>
+            <p class="text-xs text-zinc-400 mt-1">EIP International Business School · Mesón Sagrada Familia (Laravel, Tailwind, MySQL)</p>
+          </div>
+          <div class="rounded-lg bg-zinc-950 border border-zinc-800 p-4">
+            <span class="text-xs font-mono text-zinc-500">Sep 2019 – Jun 2022</span>
+            <h3 class="font-display font-semibold text-white mt-1">Higher Technical Degree in Web App Dev</h3>
+            <p class="text-xs text-zinc-400 mt-1">IES Puertas del Campo · Yumeanime (PHP, MySQL, JS)</p>
+          </div>
         </div>
 
-        <div class="content flex lg:flex-row-reverse flex-col gap-4 lg:gap-6">
-            <div class="flex justify-center items-center p-2 lg:p-12 mx-auto lg:mx-0" style="flex-shrink: 0;">
-                <img src="https://raularce-dev.github.io/portfolio/assets/me/graduacion2.jpg" alt="My end of grade celebration" class="rounded-full" style="max-width: 250px; width: 100%; height: auto;">
-            </div>
+        <p class="text-sm text-zinc-300 leading-relaxed">
+          I started the Web Application Development degree in 2019 right after finishing my baccalaureate science exams. Despite a tough first year during COVID-19, I pushed hard in design, PHP, and JavaScript to finish with top grades.
+        </p>
 
-            <div class="text-sm lg:text-xl flex flex-col justify-center px-2 lg:px-0">
-                <p>Despite that, in my bachelor studies, I decided to study science because I wanted to start a
-                    TI career instead of chemistry one.</p>
-
-                <p>Although I was thinking that that idea was the best for my vocation, when I was at the second of
-                    three days doing the final exams, a friend told me about a superior degree about coding,
-                    something I started to love in my 2<sub>nd</sub> grade of the bachelor studies, where my teacher
-                    taught me about coding in C and C++</p>
-
-                <p>Then, I decided to start the superior grade, something that was really criticised for my family.
-                    At least, I kept strong at that idea and that year, in september 2019, the <b><i>Web Application
-                            Development Superior Degree</i></b> started.</p>
-
-                <p>My 1<sub>st</sub> year there was a little bit difficult because of the <i>Covid-19</i>, and in
-                    2020-2021 course, I started again and decided to get the best grade and so, I started to study
-                    really hard. At least I got my objective.</p>
-
-                <p>My 2<sub>nd</sub> grade (2021-2022) was about a lot of design, PHP and JS projects (that last
-                    module was like "learn by yourselves" because our teacher had no idea about coding with JS, or
-                    maybe he only didn't know how to teach us).
-                    I loved that and I kept with the best grades.</p>
-            </div>
-
+        <div class="flex flex-wrap gap-2 pt-1">
+          <span class="tag-chip"><i class="fa-solid fa-certificate text-zinc-400"></i> IT Specialist in JavaScript (Certiport, 2023)</span>
+          <span class="tag-chip"><i class="fa-solid fa-certificate text-zinc-400"></i> IT Specialist in HTML &amp; CSS (Certiport, 2023)</span>
         </div>
-
-        <div class="content flex flex-col lg:flex-row justify-center items-center gap-4 lg:gap-6">
-
-            <div class="lg:pr-16 py-2 lg:py-6 flex justify-center" style="flex-shrink: 0;">
-                <img src="https://raularce-dev.github.io/portfolio/assets/me/tecnalis.png" alt="Tecnalis Logo" style="max-width: 200px; width: 100%; height: auto;">
-            </div>
-
-            <div class="text-sm lg:text-lg px-2 lg:px-0">
-                <p>At march we started the <b><i>End of Grade</i></b> project until June, meanwhile, we started to
-                    practice in a company (my practices were at <b>Tecnalis</b>). My practices started the 7
-                    <sup>th</sup> march, and I finished the 8<sub>th</sub> june, when the <i>Human resources</i>
-                    department told me to start working with a contract.</p>
-
-                <p>Until January 2024, I worked as a Fullstack Developer at the <b>Delivery department</b>
-                    installing and configuring casino games in those websites. I also fixed some client issues when a
-                    game doesn't work, the money don't flow as it should or those kind of casino things.</p>
-            </div>
-
-        </div>
-
-        <div class="content flex lg:flex-row-reverse flex-col mt-8 gap-4 lg:gap-6">
-            <div class="flex justify-center items-center lg:pr-16 py-2 lg:py-6 mx-auto lg:mx-0" style="flex-shrink: 0;">
-                <img src="https://raularce-dev.github.io/portfolio/assets/me/logo_premiumpay.png" alt="Premiumpay logo" style="max-width: 300px; width: 100%; height: auto;">
-            </div>
-
-            <div class="text-sm lg:text-xl flex flex-col justify-center px-2 lg:px-0 lg:mr-12">
-                <p>In October 2023, I decided to learn something about PHP frameworks because I was going to learn <b>Laravel</b> in March 2024 in my master's degree. Then, I started to watch some videos in youtube about how to make projects with <b>Symfony</b>, using blade templates, bootstrap and Doctrine.</p>
-
-                <p>In November I finished my project called <b><i>Awazon</i></b>. It was an online shopping page that is used for selling some ECO products.</p>
-
-                <p>Once I finished the project, the following week, a HR person from Betandeal contacted me via LinkedIn asking for a programmer that know how to work with Symfony.</p>
-
-                <p>I stopped working at Tecnalis in January and, at the time I left, I started to work at <b>Betandeal</b> (in premiumpay project, a tipster based platform). It was a business with a boss who taught me a lot about coding. I learned  about how to make professional code thanks to my bosses.</p>
-
-            </div>
-
-        </div>
-
-        <div class="content flex lg:flex-row flex-col mt-24">
-            <div class="flex justify-center items-center lg:pr-16 py-6">
-                <img src="https://raularce-dev.github.io/portfolio/assets/me/logo_ingeso.jpg" alt="Ingeso logo">
-            </div>
-
-            <div class="text-xl flex flex-col justify-center">
-                <p>In December 2025, I started working at Ingeso, specifically in the project "<b>Laboral Risk</b>". This is a web application that is used to manage the human resources needs in a company</p>
-
-                <p>I stopped working at Betandeal in november and, at the time I left, I started to work at <b>Ingeso</b>. I found a business with good values and a boss who taught me a lot about coding. Now, I'm learning a lot about how to manage a big project with my mates and refactoring old code in a new way, trying to make code more easy to work on for future developers.</p>
-
-                <p>Now, I'm working in <b>Ingeso</b>, a human resources management web application.</p>
-            </div>
-
-        </div>
-
-
-    </section>
-
+      </div>
+    </div>
+  </section>
 </div>

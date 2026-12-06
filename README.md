@@ -1,27 +1,28 @@
-# Portfolio
+# Raúl Arce Fernández — Portfolio
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 13.3.11.
+Hi! I'm **Raúl Arce Fernández**, a Fullstack Web Developer based in Málaga, Spain.
 
-## Development server
+This portfolio was built with **Angular CLI**.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## About Me
 
-## Code scaffolding
+I have 4+ years of commercial experience developing and maintaining web applications using **PHP**, **Symfony**, **Laravel**, **MySQL**, **JavaScript**, and **Angular**, along with foundational knowledge of **Flutter**.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Currently working as a **PHP Fullstack Developer** at **Ingeso** on *Laboral Group* (HR management platform).
+- Previously worked as a **PHP Symfony Developer** at **Betandeal** (*PremiumPay*) and as a **Fullstack Developer** in the Delivery team at **Tecnalis – GiG**.
+- I use AI-assisted tools efficiently to speed up debugging, refactoring, and repetitive tasks—without over-relying on them, so every application keeps its own architecture, craftsmanship, and business identity.
 
-## Build
+## Featured Projects
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- **Mesón Sagrada Familia** — Restaurant web app with online ordering, table reservations, coupons, and dish management (*Laravel, Eloquent, Tailwind CSS, MySQL, jQuery*).
+- **Yumeanime** — Anime directory and community platform with watchlists, news, and user profiles (*PHP, MySQL, JavaScript*).
+- **Awazon** — Eco-products e-commerce platform (*Symfony, Doctrine DQL, Twig, Bootstrap, MySQL*).
+- **Galor** — Collaborative digital art gallery (*PHP, MySQL, JavaScript*).
+- **Fallon Carrington** — Web storefront for a university thesis project (*PHP, MySQL, JavaScript*).
 
-## Running unit tests
+## Links
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+- **Live Portfolio:** [raularce-dev.github.io/portfolio](https://raularce-dev.github.io/portfolio/)
+- **GitHub:** [github.com/raularce-dev](https://github.com/raularce-dev)
+- **LinkedIn:** [linkedin.com/in/raularce-dev](https://www.linkedin.com/in/raularce-dev/)
+- **Email:** raularcefernandez@gmail.com

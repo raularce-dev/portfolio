@@ -21,10 +21,10 @@ body {
 
 .myBackground {
   background-color: #09090b;
-  background-image: linear-gradient(180deg, rgba(24, 24, 27, 0.35) 0%, rgba(9, 9, 11, 0.96) 420px),
+  background-image: linear-gradient(rgba(9, 9, 11, 0.92), rgba(9, 9, 11, 0.92)),
     url("assets/background/PortfolioBackground2.png");
-  background-repeat: no-repeat, repeat;
-  background-size: 100% 420px, 850px auto;
+  background-repeat: repeat;
+  background-size: auto, 850px auto;
   color: var(--text-main);
 }
 

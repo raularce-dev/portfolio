@@ -54,8 +54,8 @@
     </button>
   </nav>
 
-  <!-- Mobile Dropdown -->
-  <div *ngIf="mobileMenuOpen" class="md:hidden border-t border-zinc-800 bg-zinc-950 px-4 py-3 space-y-1">
+  <!-- Mobile Dropdown (overlay) -->
+  <div *ngIf="mobileMenuOpen" class="md:hidden absolute top-full left-0 right-0 z-50 border-t border-b border-zinc-800 bg-zinc-950/95 backdrop-blur-md shadow-2xl px-4 py-3 space-y-1">
     <a
       routerLink="/"
       (click)="closeMenu()"
